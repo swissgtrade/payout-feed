@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T12:56:31Z",
+  "updated_at": "2026-11-28T20:53:59Z",
   "history_fields": [
     "accountId",
     "closePrice",
@@ -1933,6 +1933,18 @@
           "commission": 1
         }
       ]
+    },
+    {
+      "id": "BOT-7961071442562479",
+      "ypf_state": "Active",
+      "ypf_balance": 5000.0,
+      "ypf_equity": 5000.0,
+      "trades_balance": 5000.0,
+      "gap": 0.0,
+      "rows": {},
+      "closed_rows": 0,
+      "positions": 0,
+      "excluded": "solde trades"
     },
     {
       "id": "BOT-7672559588205519",
