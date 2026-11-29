@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:53:59Z",
+  "updated_at": "2026-11-29T02:02:03Z",
   "period": {
     "start": null,
     "end": null
@@ -44,7 +44,7 @@
       "full": 20
     }
   ],
-  "accounts_tracked": 35,
+  "accounts_tracked": 34,
   "accounts_in_gain": 10,
   "ranking": [
     {
