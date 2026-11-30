@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T19:11:14Z",
+  "updated_at": "2026-11-30T20:11:15Z",
   "period": {
     "start": null,
     "end": null
@@ -45,7 +45,7 @@
     }
   ],
   "accounts_tracked": 34,
-  "accounts_in_gain": 10,
+  "accounts_in_gain": 11,
   "ranking": [
     {
       "id": "BOT-8517304211838272",
@@ -543,26 +543,26 @@
     },
     {
       "id": "BOT-7218972653210030",
-      "score": 53,
+      "score": 54,
       "points": {
-        "net_profit": 2.9,
+        "net_profit": 4.4,
         "profit_factor": 15.0,
         "max_drawdown": 25.0,
         "sharpe": 0.0,
         "positive_days": 10.0,
         "best_day_share": 0.0
       },
-      "net_profit": 292.0,
-      "return_pct": 5.84,
-      "balance": 5292.0,
+      "net_profit": 438.0,
+      "return_pct": 8.76,
+      "balance": 5438.0,
       "max_drawdown": 0.0,
       "profit_factor": null,
       "no_losing_trade": true,
       "sharpe": null,
       "positive_days": 100.0,
-      "best_day": 292.0,
+      "best_day": 438.0,
       "best_day_share": 100.0,
-      "trades": 2,
+      "trades": 3,
       "days_traded": 1,
       "markets": [
         "NQ"
@@ -575,33 +575,33 @@
         ],
         [
           "2026-11-30",
-          5292.0
+          5438.0
         ]
       ],
       "rank": 5
     },
     {
       "id": "BOT-2553006837027769",
-      "score": 47,
+      "score": 46,
       "points": {
-        "net_profit": 4.8,
-        "profit_factor": 3.0,
+        "net_profit": 4.5,
+        "profit_factor": 2.7,
         "max_drawdown": 23.9,
         "sharpe": 10.5,
         "positive_days": 4.3,
-        "best_day_share": 0.2
+        "best_day_share": 0.0
       },
-      "net_profit": 484.5,
-      "return_pct": 9.69,
-      "balance": 5484.5,
+      "net_profit": 450.0,
+      "return_pct": 9.0,
+      "balance": 5450.0,
       "max_drawdown": 346.75,
-      "profit_factor": 1.4,
+      "profit_factor": 1.36,
       "no_losing_trade": false,
-      "sharpe": 6.06,
+      "sharpe": 5.6,
       "positive_days": 57.1,
       "best_day": 381.0,
-      "best_day_share": 78.6,
-      "trades": 41,
+      "best_day_share": 84.7,
+      "trades": 42,
       "days_traded": 7,
       "markets": [
         "MES",
@@ -639,7 +639,7 @@
         ],
         [
           "2026-11-30",
-          5484.5
+          5450.0
         ]
       ],
       "rank": 6
