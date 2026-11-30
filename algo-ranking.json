@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:11:14Z",
+  "updated_at": "2026-11-30T09:11:13Z",
   "period": {
     "start": null,
     "end": null
@@ -55,21 +55,21 @@
         "profit_factor": 3.8,
         "max_drawdown": 0.0,
         "sharpe": 15.0,
-        "positive_days": 8.5,
-        "best_day_share": 8.3
+        "positive_days": 8.8,
+        "best_day_share": 8.4
       },
-      "net_profit": 23982.25,
-      "return_pct": 479.64,
-      "balance": 28982.25,
+      "net_profit": 24134.75,
+      "return_pct": 482.69,
+      "balance": 29134.75,
       "max_drawdown": 6127.5,
       "profit_factor": 1.51,
       "no_losing_trade": false,
-      "sharpe": 6.05,
-      "positive_days": 74.1,
+      "sharpe": 5.97,
+      "positive_days": 75.0,
       "best_day": 7215.0,
-      "best_day_share": 30.1,
-      "trades": 125,
-      "days_traded": 27,
+      "best_day_share": 29.9,
+      "trades": 126,
+      "days_traded": 28,
       "markets": [
         "MES"
       ],
@@ -186,6 +186,10 @@
         [
           "2026-11-27",
           28982.25
+        ],
+        [
+          "2026-11-30",
+          29134.75
         ]
       ],
       "rank": 1
