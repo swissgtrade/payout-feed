@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T06:56:20Z",
+  "updated_at": "2026-11-30T07:11:16Z",
   "history_fields": [
     "accountId",
     "closePrice",
@@ -1210,34 +1210,23 @@
     {
       "id": "BOT-8517304211838272",
       "ypf_state": "Active",
-      "ypf_balance": 6194.0,
-      "ypf_equity": 6538.0,
-      "trades_balance": 6240.0,
-      "gap": -46.0,
+      "ypf_balance": 6316.0,
+      "ypf_equity": 6316.0,
+      "trades_balance": 6360.0,
+      "gap": -44.0,
       "rows": {
         "ClosedNormal/Buy": [
-          289,
-          1405.0
+          290,
+          1525.0
         ],
         "ClosedNormal/Sell": [
           257,
           -165.0
         ]
       },
-      "closed_rows": 546,
-      "positions": 232,
+      "closed_rows": 547,
+      "positions": 233,
       "recent": [
-        {
-          "openTime": "2026-11-30T03:15:00.243Z",
-          "closeTime": "2026-11-30T03:17:24.974Z",
-          "timestamp": "2026-11-30T03:17:24.989139Z",
-          "state": "ClosedNormal",
-          "command": "Buy",
-          "tradeSymbol": "MNQ.CME",
-          "volume": 1,
-          "profit": 52.5,
-          "commission": 1
-        },
         {
           "openTime": "2026-11-30T03:15:00.243Z",
           "closeTime": "2026-11-30T03:17:24.974Z",
@@ -1446,6 +1435,17 @@
           "volume": 1,
           "profit": 10.000000000000853,
           "commission": 1
+        },
+        {
+          "openTime": "2026-11-30T05:45:00.139Z",
+          "closeTime": "2026-11-30T07:11:05.178Z",
+          "timestamp": "2026-11-30T07:11:05.195043Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 4,
+          "profit": 124,
+          "commission": 4
         }
       ]
     },
@@ -1453,7 +1453,7 @@
       "id": "BOT-1060364672318105",
       "ypf_state": "Active",
       "ypf_balance": 10384.5,
-      "ypf_equity": 9737.0,
+      "ypf_equity": 9792.5,
       "trades_balance": 10376.0,
       "gap": 8.5,
       "rows": {
@@ -1695,7 +1695,7 @@
       "id": "BOT-9517409723160707",
       "ypf_state": "Active",
       "ypf_balance": 28977.25,
-      "ypf_equity": 29702.25,
+      "ypf_equity": 29577.25,
       "trades_balance": 28982.25,
       "gap": -5.0,
       "rows": {
@@ -1937,7 +1937,7 @@
       "id": "BOT-6192455356057268",
       "ypf_state": "Active",
       "ypf_balance": 6608.5,
-      "ypf_equity": 6244.5,
+      "ypf_equity": 6300.0,
       "trades_balance": 6609.0,
       "gap": -0.5,
       "rows": {
