@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T00:11:16Z",
+  "updated_at": "2026-12-01T01:11:14Z",
   "history_fields": [
     "accountId",
     "closePrice",
@@ -1695,7 +1695,7 @@
       "id": "BOT-6192455356057268",
       "ypf_state": "Active",
       "ypf_balance": 6252.0,
-      "ypf_equity": 6246.5,
+      "ypf_equity": 6216.5,
       "trades_balance": 6252.5,
       "gap": -0.5,
       "rows": {
@@ -1714,18 +1714,22 @@
     {
       "id": "BOT-7961071442562479",
       "ypf_state": "Active",
-      "ypf_balance": 4858.0,
-      "ypf_equity": 4858.0,
-      "trades_balance": 4858.0,
+      "ypf_balance": 4716.0,
+      "ypf_equity": 4716.0,
+      "trades_balance": 4716.0,
       "gap": 0.0,
       "rows": {
         "ClosedNormal/Buy": [
           1,
           -142.0
+        ],
+        "ClosedNormal/Sell": [
+          1,
+          -142.0
         ]
       },
-      "closed_rows": 1,
-      "positions": 1,
+      "closed_rows": 2,
+      "positions": 2,
       "excluded": "solde trades"
     },
     {
@@ -1826,9 +1830,9 @@
     {
       "id": "BOT-2159721934000208",
       "ypf_state": "Active",
-      "ypf_balance": 5117.0,
-      "ypf_equity": 5117.0,
-      "trades_balance": 5117.0,
+      "ypf_balance": 5616.5,
+      "ypf_equity": 5616.5,
+      "trades_balance": 5616.5,
       "gap": 0.0,
       "rows": {
         "ClosedNormal/Buy": [
@@ -1836,12 +1840,12 @@
           -496.5
         ],
         "ClosedNormal/Sell": [
-          4,
-          613.5
+          5,
+          1113.0
         ]
       },
-      "closed_rows": 16,
-      "positions": 13
+      "closed_rows": 17,
+      "positions": 14
     },
     {
       "id": "BOT-2553006837027769",
@@ -2013,9 +2017,9 @@
     {
       "id": "BOT-4632633129017391",
       "ypf_state": "Active",
-      "ypf_balance": 3602.0,
-      "ypf_equity": 3602.0,
-      "trades_balance": 3602.0,
+      "ypf_balance": 3749.0,
+      "ypf_equity": 3749.0,
+      "trades_balance": 3749.0,
       "gap": -0.0,
       "rows": {
         "ClosedNormal/Buy": [
@@ -2023,12 +2027,12 @@
           -382.0
         ],
         "ClosedNormal/Sell": [
-          55,
-          -1016.0
+          59,
+          -869.0
         ]
       },
-      "closed_rows": 67,
-      "positions": 33,
+      "closed_rows": 71,
+      "positions": 34,
       "excluded": "solde trades"
     },
     {
