@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T20:11:15Z",
+  "updated_at": "2026-12-01T21:11:17Z",
   "period": {
     "start": null,
     "end": null
@@ -917,17 +917,17 @@
         "positive_days": 2.5,
         "best_day_share": 0.0
       },
-      "net_profit": 1128.0,
-      "return_pct": 22.56,
-      "balance": 6128.0,
+      "net_profit": 1132.5,
+      "return_pct": 22.65,
+      "balance": 6132.5,
       "max_drawdown": 2527.0,
       "profit_factor": 1.12,
       "no_losing_trade": false,
       "sharpe": 1.31,
       "positive_days": 50.0,
       "best_day": 1739.25,
-      "best_day_share": 154.2,
-      "trades": 111,
+      "best_day_share": 153.6,
+      "trades": 112,
       "days_traded": 22,
       "markets": [
         "ES",
@@ -1025,7 +1025,7 @@
         ],
         [
           "2026-12-01",
-          6128.0
+          6132.5
         ]
       ],
       "rank": 10
