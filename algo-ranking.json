@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T01:54:59Z",
+  "updated_at": "2026-12-01T02:11:27Z",
   "period": {
     "start": null,
     "end": null
@@ -294,26 +294,26 @@
     },
     {
       "id": "BOT-8517304211838272",
-      "score": 59,
+      "score": 58,
       "points": {
-        "net_profit": 13.2,
+        "net_profit": 12.8,
         "profit_factor": 2.0,
         "max_drawdown": 19.8,
         "sharpe": 15.0,
         "positive_days": 5.3,
-        "best_day_share": 3.9
+        "best_day_share": 3.5
       },
-      "net_profit": 1317.0,
-      "return_pct": 26.34,
-      "balance": 6317.0,
+      "net_profit": 1275.0,
+      "return_pct": 25.5,
+      "balance": 6275.0,
       "max_drawdown": 718.0,
-      "profit_factor": 1.27,
+      "profit_factor": 1.26,
       "no_losing_trade": false,
-      "sharpe": 5.1,
+      "sharpe": 4.89,
       "positive_days": 61.1,
       "best_day": 749.0,
-      "best_day_share": 56.9,
-      "trades": 236,
+      "best_day_share": 58.7,
+      "trades": 237,
       "days_traded": 18,
       "markets": [
         "MCL",
@@ -397,7 +397,7 @@
         ],
         [
           "2026-12-01",
-          6317.0
+          6275.0
         ]
       ],
       "rank": 3
