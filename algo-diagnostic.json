@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T12:11:15Z",
+  "updated_at": "2026-12-01T14:11:21Z",
   "history_fields": [
     "accountId",
     "closePrice",
@@ -1210,45 +1210,23 @@
     {
       "id": "BOT-8517304211838272",
       "ypf_state": "Active",
-      "ypf_balance": 6151.0,
-      "ypf_equity": 6151.0,
-      "trades_balance": 6195.0,
-      "gap": -44.0,
+      "ypf_balance": 6165.5,
+      "ypf_equity": 6149.5,
+      "trades_balance": 6210.0,
+      "gap": -44.5,
       "rows": {
         "ClosedNormal/Buy": [
           298,
           1512.0
         ],
         "ClosedNormal/Sell": [
-          267,
-          -317.0
+          269,
+          -302.0
         ]
       },
-      "closed_rows": 565,
-      "positions": 242,
+      "closed_rows": 567,
+      "positions": 244,
       "recent": [
-        {
-          "openTime": "2026-11-30T06:15:00.83Z",
-          "closeTime": "2026-11-30T06:44:07.88Z",
-          "timestamp": "2026-11-30T06:44:07.900412Z",
-          "state": "ClosedNormal",
-          "command": "Buy",
-          "tradeSymbol": "MCL.NYMEX",
-          "volume": 1,
-          "profit": 10.000000000000853,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-11-30T05:45:00.139Z",
-          "closeTime": "2026-11-30T07:11:05.178Z",
-          "timestamp": "2026-11-30T07:11:05.195043Z",
-          "state": "ClosedNormal",
-          "command": "Buy",
-          "tradeSymbol": "MNQ.CME",
-          "volume": 4,
-          "profit": 124,
-          "commission": 4
-        },
         {
           "openTime": "2026-11-30T13:38:18.293Z",
           "closeTime": "2026-11-30T13:40:39.053Z",
@@ -1445,6 +1423,28 @@
           "tradeSymbol": "MYM.CBOT",
           "volume": 1,
           "profit": -10.5,
+          "commission": 1
+        },
+        {
+          "openTime": "2026-12-01T13:47:21.127Z",
+          "closeTime": "2026-12-01T13:52:45.762Z",
+          "timestamp": "2026-12-01T13:52:45.781888Z",
+          "state": "ClosedNormal",
+          "command": "Sell",
+          "tradeSymbol": "MCL.NYMEX",
+          "volume": 1,
+          "profit": 8.499999999999375,
+          "commission": 1
+        },
+        {
+          "openTime": "2026-12-01T13:33:43.993Z",
+          "closeTime": "2026-12-01T13:52:45.762Z",
+          "timestamp": "2026-12-01T13:52:45.781895Z",
+          "state": "ClosedNormal",
+          "command": "Sell",
+          "tradeSymbol": "MCL.NYMEX",
+          "volume": 1,
+          "profit": 8.499999999999375,
           "commission": 1
         }
       ]
@@ -1692,253 +1692,10 @@
       ]
     },
     {
-      "id": "BOT-4632633129017391",
-      "ypf_state": "Active",
-      "ypf_balance": 3419.0,
-      "ypf_equity": 2689.0,
-      "trades_balance": 3421.0,
-      "gap": -2.0,
-      "rows": {
-        "ClosedNormal/Buy": [
-          16,
-          -235.0
-        ],
-        "ClosedNormal/Sell": [
-          63,
-          -1344.0
-        ]
-      },
-      "closed_rows": 79,
-      "positions": 36,
-      "recent": [
-        {
-          "openTime": "2026-11-27T09:55:38.265Z",
-          "closeTime": "2026-11-27T10:56:25.134Z",
-          "timestamp": "2026-11-27T10:56:25.147189Z",
-          "state": "ClosedNormal",
-          "command": "Buy",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": 50,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-11-27T09:55:38.265Z",
-          "closeTime": "2026-11-27T11:49:07.587Z",
-          "timestamp": "2026-11-27T11:49:07.599905Z",
-          "state": "ClosedNormal",
-          "command": "Buy",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": -67.99999999999727,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-11-27T09:55:38.265Z",
-          "closeTime": "2026-11-27T11:49:07.587Z",
-          "timestamp": "2026-11-27T11:49:07.599912Z",
-          "state": "ClosedNormal",
-          "command": "Buy",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": -67.99999999999727,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-11-27T11:49:07.587Z",
-          "closeTime": "2026-11-27T13:52:14.029Z",
-          "timestamp": "2026-11-27T13:52:14.04848Z",
-          "state": "ClosedNormal",
-          "command": "Sell",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 2,
-          "profit": 500,
-          "commission": 2
-        },
-        {
-          "openTime": "2026-11-30T14:56:18.494Z",
-          "closeTime": "2026-11-30T14:56:42.793Z",
-          "timestamp": "2026-11-30T14:56:42.813003Z",
-          "state": "ClosedNormal",
-          "command": "Sell",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": -75.00000000000455,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-11-30T14:56:18.494Z",
-          "closeTime": "2026-11-30T14:56:42.793Z",
-          "timestamp": "2026-11-30T14:56:42.813004Z",
-          "state": "ClosedNormal",
-          "command": "Sell",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": -75.00000000000455,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-11-30T14:56:18.494Z",
-          "closeTime": "2026-11-30T14:56:42.793Z",
-          "timestamp": "2026-11-30T14:56:42.813006Z",
-          "state": "ClosedNormal",
-          "command": "Sell",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": -75.00000000000455,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-11-30T14:56:18.494Z",
-          "closeTime": "2026-11-30T14:56:42.793Z",
-          "timestamp": "2026-11-30T14:56:42.813007Z",
-          "state": "ClosedNormal",
-          "command": "Sell",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 3,
-          "profit": -225.00000000001364,
-          "commission": 3
-        },
-        {
-          "openTime": "2026-12-01T00:17:51.093Z",
-          "closeTime": "2026-12-01T00:38:36.957Z",
-          "timestamp": "2026-12-01T00:38:36.982692Z",
-          "state": "ClosedNormal",
-          "command": "Sell",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": 49.99999999999545,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-12-01T00:17:51.093Z",
-          "closeTime": "2026-12-01T00:38:36.957Z",
-          "timestamp": "2026-12-01T00:38:36.982704Z",
-          "state": "ClosedNormal",
-          "command": "Sell",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": 49.99999999999545,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-12-01T00:17:51.093Z",
-          "closeTime": "2026-12-01T00:38:36.957Z",
-          "timestamp": "2026-12-01T00:38:36.982706Z",
-          "state": "ClosedNormal",
-          "command": "Sell",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": 49.99999999999545,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-12-01T00:17:51.093Z",
-          "closeTime": "2026-12-01T01:00:01.947Z",
-          "timestamp": "2026-12-01T01:00:01.965093Z",
-          "state": "ClosedNormal",
-          "command": "Sell",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 3,
-          "profit": 2.999999999983629,
-          "commission": 3
-        },
-        {
-          "openTime": "2026-12-01T02:35:56.229Z",
-          "closeTime": "2026-12-01T02:45:28.566Z",
-          "timestamp": "2026-12-01T02:45:28.576652Z",
-          "state": "ClosedNormal",
-          "command": "Sell",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": -94.00000000000091,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-12-01T02:35:56.229Z",
-          "closeTime": "2026-12-01T02:45:28.567Z",
-          "timestamp": "2026-12-01T02:45:28.576668Z",
-          "state": "ClosedNormal",
-          "command": "Sell",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": -94.00000000000091,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-12-01T02:35:56.229Z",
-          "closeTime": "2026-12-01T02:45:28.567Z",
-          "timestamp": "2026-12-01T02:45:28.57667Z",
-          "state": "ClosedNormal",
-          "command": "Sell",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": -94.00000000000091,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-12-01T02:35:56.229Z",
-          "closeTime": "2026-12-01T02:45:28.567Z",
-          "timestamp": "2026-12-01T02:45:28.588372Z",
-          "state": "ClosedNormal",
-          "command": "Sell",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 2,
-          "profit": -188.00000000000182,
-          "commission": 2
-        },
-        {
-          "openTime": "2026-12-01T05:05:31.853Z",
-          "closeTime": "2026-12-01T05:34:13.93Z",
-          "timestamp": "2026-12-01T05:34:13.950799Z",
-          "state": "ClosedNormal",
-          "command": "Buy",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": 50,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-12-01T05:05:31.853Z",
-          "closeTime": "2026-12-01T05:34:13.93Z",
-          "timestamp": "2026-12-01T05:34:13.950805Z",
-          "state": "ClosedNormal",
-          "command": "Buy",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": 50,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-12-01T05:05:31.853Z",
-          "closeTime": "2026-12-01T05:34:13.93Z",
-          "timestamp": "2026-12-01T05:34:13.950806Z",
-          "state": "ClosedNormal",
-          "command": "Buy",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 1,
-          "profit": 50,
-          "commission": 1
-        },
-        {
-          "openTime": "2026-12-01T05:05:31.853Z",
-          "closeTime": "2026-12-01T05:35:25.995Z",
-          "timestamp": "2026-12-01T05:35:26.018592Z",
-          "state": "ClosedNormal",
-          "command": "Buy",
-          "tradeSymbol": "MGC.COMEX",
-          "volume": 2,
-          "profit": 2.000000000007276,
-          "commission": 2
-        }
-      ],
-      "excluded": "solde trades"
-    },
-    {
       "id": "BOT-6192455356057268",
       "ypf_state": "Active",
       "ypf_balance": 6037.0,
-      "ypf_equity": 6060.5,
+      "ypf_equity": 5712.5,
       "trades_balance": 6037.5,
       "gap": -0.5,
       "rows": {
@@ -2134,9 +1891,9 @@
     {
       "id": "BOT-7301772457403182",
       "ypf_state": "Active",
-      "ypf_balance": 5236.0,
-      "ypf_equity": 5236.0,
-      "trades_balance": 5236.0,
+      "ypf_balance": 5427.0,
+      "ypf_equity": 5427.0,
+      "trades_balance": 5427.0,
       "gap": 0.0,
       "rows": {
         "ClosedNormal/Buy": [
@@ -2144,12 +1901,12 @@
           -223.0
         ],
         "ClosedNormal/Sell": [
-          4,
-          459.0
+          5,
+          650.0
         ]
       },
-      "closed_rows": 6,
-      "positions": 6
+      "closed_rows": 7,
+      "positions": 7
     },
     {
       "id": "BOT-4579867662555733",
@@ -2256,6 +2013,27 @@
       },
       "closed_rows": 9,
       "positions": 9
+    },
+    {
+      "id": "BOT-4632633129017391",
+      "ypf_state": "Active",
+      "ypf_balance": 2215.0,
+      "ypf_equity": 2215.0,
+      "trades_balance": 2215.0,
+      "gap": -0.0,
+      "rows": {
+        "ClosedNormal/Buy": [
+          17,
+          -655.0
+        ],
+        "ClosedNormal/Sell": [
+          64,
+          -2130.0
+        ]
+      },
+      "closed_rows": 81,
+      "positions": 38,
+      "excluded": "solde trades"
     },
     {
       "id": "BOT-3223284404530091",
