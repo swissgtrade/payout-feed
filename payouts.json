@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-12-02T12:11:40Z",
-  "total_amount": 289563.01,
+  "updated_at": "2026-12-02T13:11:41Z",
+  "total_amount": 291358.28,
   "payouts": [
+    {
+      "name": "VITOR",
+      "amount": "$1,795.27",
+      "status": "Versé",
+      "image": "certs/6afd4b11963c5231cc239615.png"
+    },
     {
       "name": "CHINASA",
       "amount": "$630.00",
@@ -55,12 +61,6 @@
       "amount": "$1,971.00",
       "status": "Versé",
       "image": "certs/6afdeed23527246879bdce0f.png"
-    },
-    {
-      "name": "SHEMSI",
-      "amount": "$905.85",
-      "status": "Versé",
-      "image": "certs/6afbf8d8da6dbcf31ee28701.png"
     }
   ]
 }
