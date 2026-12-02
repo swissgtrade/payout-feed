@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:11:17Z",
+  "updated_at": "2026-12-02T15:11:14Z",
   "period": {
     "start": null,
     "end": null
@@ -45,7 +45,7 @@
     }
   ],
   "accounts_tracked": 33,
-  "accounts_in_gain": 10,
+  "accounts_in_gain": 11,
   "ranking": [
     {
       "id": "BOT-8517304211838272",
