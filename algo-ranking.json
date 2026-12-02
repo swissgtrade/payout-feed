@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T20:11:15Z",
+  "updated_at": "2026-12-02T21:11:20Z",
   "period": {
     "start": null,
     "end": null
@@ -166,23 +166,23 @@
       "score": 57,
       "points": {
         "net_profit": 25.0,
-        "profit_factor": 3.1,
+        "profit_factor": 2.9,
         "max_drawdown": 0.0,
         "sharpe": 15.0,
         "positive_days": 6.7,
-        "best_day_share": 7.6
+        "best_day_share": 7.4
       },
-      "net_profit": 20959.25,
-      "return_pct": 419.19,
-      "balance": 25959.25,
+      "net_profit": 20174.25,
+      "return_pct": 403.49,
+      "balance": 25174.25,
       "max_drawdown": 6127.5,
-      "profit_factor": 1.41,
+      "profit_factor": 1.39,
       "no_losing_trade": false,
-      "sharpe": 4.84,
+      "sharpe": 4.61,
       "positive_days": 66.7,
       "best_day": 7215.0,
-      "best_day_share": 34.4,
-      "trades": 133,
+      "best_day_share": 35.8,
+      "trades": 134,
       "days_traded": 30,
       "markets": [
         "MES"
@@ -311,7 +311,7 @@
         ],
         [
           "2026-12-02",
-          25959.25
+          25174.25
         ]
       ],
       "rank": 2
