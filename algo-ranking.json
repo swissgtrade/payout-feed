@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T09:11:16Z",
+  "updated_at": "2026-12-03T10:11:28Z",
   "period": {
     "start": null,
     "end": null
@@ -51,24 +51,24 @@
       "id": "BOT-8517304211838272",
       "score": 64,
       "points": {
-        "net_profit": 15.4,
+        "net_profit": 15.5,
         "profit_factor": 2.2,
         "max_drawdown": 19.8,
         "sharpe": 15.0,
         "positive_days": 6.2,
-        "best_day_share": 5.2
+        "best_day_share": 5.3
       },
-      "net_profit": 1544.0,
-      "return_pct": 30.88,
-      "balance": 6544.0,
+      "net_profit": 1547.0,
+      "return_pct": 30.94,
+      "balance": 6547.0,
       "max_drawdown": 718.0,
       "profit_factor": 1.29,
       "no_losing_trade": false,
-      "sharpe": 5.71,
+      "sharpe": 5.72,
       "positive_days": 65.0,
       "best_day": 749.0,
-      "best_day_share": 48.5,
-      "trades": 264,
+      "best_day_share": 48.4,
+      "trades": 267,
       "days_traded": 20,
       "markets": [
         "MCL",
@@ -160,7 +160,7 @@
         ],
         [
           "2026-12-03",
-          6544.0
+          6547.0
         ]
       ],
       "rank": 1
@@ -858,17 +858,17 @@
         "positive_days": 2.5,
         "best_day_share": 0.0
       },
-      "net_profit": 804.5,
-      "return_pct": 16.09,
-      "balance": 5804.5,
+      "net_profit": 797.75,
+      "return_pct": 15.96,
+      "balance": 5797.75,
       "max_drawdown": 2527.0,
       "profit_factor": 1.08,
       "no_losing_trade": false,
       "sharpe": 0.88,
       "positive_days": 50.0,
       "best_day": 1739.25,
-      "best_day_share": 216.2,
-      "trades": 117,
+      "best_day_share": 218.0,
+      "trades": 118,
       "days_traded": 24,
       "markets": [
         "ES",
@@ -974,7 +974,7 @@
         ],
         [
           "2026-12-03",
-          5804.5
+          5797.75
         ]
       ],
       "rank": 9
