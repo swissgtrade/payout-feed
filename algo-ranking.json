@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:11:14Z",
+  "updated_at": "2026-12-03T08:11:16Z",
   "period": {
     "start": null,
     "end": null
@@ -450,26 +450,26 @@
     },
     {
       "id": "BOT-1060364672318105",
-      "score": 50,
+      "score": 48,
       "points": {
         "net_profit": 25.0,
-        "profit_factor": 1.9,
+        "profit_factor": 1.7,
         "max_drawdown": 0.0,
-        "sharpe": 14.7,
+        "sharpe": 13.7,
         "positive_days": 4.7,
-        "best_day_share": 4.0
+        "best_day_share": 3.4
       },
-      "net_profit": 4243.0,
-      "return_pct": 84.86,
-      "balance": 9243.0,
+      "net_profit": 3986.0,
+      "return_pct": 79.72,
+      "balance": 8986.0,
       "max_drawdown": 2981.5,
-      "profit_factor": 1.25,
+      "profit_factor": 1.23,
       "no_losing_trade": false,
-      "sharpe": 2.94,
+      "sharpe": 2.73,
       "positive_days": 58.6,
       "best_day": 2367.0,
-      "best_day_share": 55.8,
-      "trades": 211,
+      "best_day_share": 59.4,
+      "trades": 212,
       "days_traded": 29,
       "markets": [
         "MNQ"
@@ -594,7 +594,7 @@
         ],
         [
           "2026-12-03",
-          9243.0
+          8986.0
         ]
       ],
       "rank": 5
@@ -981,26 +981,26 @@
     },
     {
       "id": "BOT-6192455356057268",
-      "score": 11,
+      "score": 7,
       "points": {
-        "net_profit": 4.9,
+        "net_profit": 2.2,
         "profit_factor": 0.2,
         "max_drawdown": 0.0,
-        "sharpe": 3.1,
+        "sharpe": 1.4,
         "positive_days": 3.2,
         "best_day_share": 0.0
       },
-      "net_profit": 486.0,
-      "return_pct": 9.72,
-      "balance": 5486.0,
-      "max_drawdown": 3067.0,
-      "profit_factor": 1.03,
+      "net_profit": 222.0,
+      "return_pct": 4.44,
+      "balance": 5222.0,
+      "max_drawdown": 3331.0,
+      "profit_factor": 1.02,
       "no_losing_trade": false,
-      "sharpe": 0.61,
+      "sharpe": 0.27,
       "positive_days": 52.9,
       "best_day": 1282.0,
-      "best_day_share": 263.8,
-      "trades": 85,
+      "best_day_share": 577.5,
+      "trades": 86,
       "days_traded": 17,
       "markets": [
         "MNQ"
@@ -1077,7 +1077,7 @@
         ],
         [
           "2026-12-03",
-          5486.0
+          5222.0
         ]
       ],
       "rank": 10
