@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:11:14Z",
+  "updated_at": "2026-12-03T05:11:18Z",
   "history_fields": [
     "accountId",
     "closePrice",
@@ -1210,10 +1210,10 @@
     {
       "id": "BOT-8517304211838272",
       "ypf_state": "Active",
-      "ypf_balance": 6527.0,
-      "ypf_equity": 6527.0,
+      "ypf_balance": 6526.0,
+      "ypf_equity": 6560.0,
       "trades_balance": 6571.0,
-      "gap": -44.0,
+      "gap": -45.0,
       "rows": {
         "ClosedNormal/Buy": [
           310,
@@ -1452,9 +1452,9 @@
     {
       "id": "BOT-1060364672318105",
       "ypf_state": "Active",
-      "ypf_balance": 9885.5,
-      "ypf_equity": 9338.0,
-      "trades_balance": 9877.0,
+      "ypf_balance": 9251.5,
+      "ypf_equity": 9234.5,
+      "trades_balance": 9243.0,
       "gap": 8.5,
       "rows": {
         "ClosedNormal/Buy": [
@@ -1462,24 +1462,13 @@
           -2213.5
         ],
         "ClosedNormal/Sell": [
-          134,
-          7090.5
+          135,
+          6456.5
         ]
       },
-      "closed_rows": 282,
-      "positions": 210,
+      "closed_rows": 283,
+      "positions": 211,
       "recent": [
-        {
-          "openTime": "2026-11-20T17:00:00.144Z",
-          "closeTime": "2026-11-20T17:03:30.189Z",
-          "timestamp": "2026-11-20T17:03:30.211026Z",
-          "state": "ClosedNormal",
-          "command": "Sell",
-          "tradeSymbol": "MNQ.CME",
-          "volume": 1,
-          "profit": 333,
-          "commission": 1
-        },
         {
           "openTime": "2026-11-20T17:30:48.027Z",
           "closeTime": "2026-11-20T19:17:54.839Z",
@@ -1688,6 +1677,259 @@
           "volume": 1,
           "profit": -498,
           "commission": 1
+        },
+        {
+          "openTime": "2026-12-02T23:30:20.154Z",
+          "closeTime": "2026-12-03T04:39:35.989Z",
+          "timestamp": "2026-12-03T04:39:35.998233Z",
+          "state": "ClosedNormal",
+          "command": "Sell",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 1,
+          "profit": -633,
+          "commission": 1
+        }
+      ]
+    },
+    {
+      "id": "BOT-2159721934000208",
+      "ypf_state": "Active",
+      "ypf_balance": 6053.0,
+      "ypf_equity": 6026.0,
+      "trades_balance": 6057.5,
+      "gap": -4.5,
+      "rows": {
+        "ClosedNormal/Buy": [
+          13,
+          -375.0
+        ],
+        "ClosedNormal/Sell": [
+          8,
+          1432.5
+        ]
+      },
+      "closed_rows": 21,
+      "positions": 18,
+      "recent": [
+        {
+          "openTime": "2026-11-19T12:00:29.237Z",
+          "closeTime": "2026-11-19T12:02:18.068Z",
+          "timestamp": "2026-11-19T12:02:18.083119Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 1,
+          "profit": 48,
+          "commission": 1
+        },
+        {
+          "openTime": "2026-11-19T12:00:29.237Z",
+          "closeTime": "2026-11-19T12:02:18.068Z",
+          "timestamp": "2026-11-19T12:02:18.083122Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 1,
+          "profit": 48,
+          "commission": 1
+        },
+        {
+          "openTime": "2026-11-19T12:00:29.237Z",
+          "closeTime": "2026-11-19T12:02:18.068Z",
+          "timestamp": "2026-11-19T12:02:18.08312Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 1,
+          "profit": 48,
+          "commission": 1
+        },
+        {
+          "openTime": "2026-11-20T09:39:07.208Z",
+          "closeTime": "2026-11-20T09:39:29.504Z",
+          "timestamp": "2026-11-20T09:39:29.5227Z",
+          "state": "ClosedNormal",
+          "command": "Sell",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 1,
+          "profit": 5.5,
+          "commission": 1
+        },
+        {
+          "openTime": "2026-11-24T12:53:10.608Z",
+          "closeTime": "2026-11-24T12:53:12.683Z",
+          "timestamp": "2026-11-24T12:53:12.712134Z",
+          "state": "ClosedNormal",
+          "command": "Sell",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 10,
+          "profit": -115,
+          "commission": 10
+        },
+        {
+          "openTime": "2026-11-25T12:12:01.053Z",
+          "closeTime": "2026-11-25T12:14:00.137Z",
+          "timestamp": "2026-11-25T12:14:00.161934Z",
+          "state": "ClosedNormal",
+          "command": "Sell",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 10,
+          "profit": -165,
+          "commission": 10
+        },
+        {
+          "openTime": "2026-11-26T12:13:30.633Z",
+          "closeTime": "2026-11-26T12:16:00.137Z",
+          "timestamp": "2026-11-26T12:16:00.157532Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 10,
+          "profit": 345,
+          "commission": 10
+        },
+        {
+          "openTime": "2026-11-26T12:50:30.191Z",
+          "closeTime": "2026-11-26T12:52:31.827Z",
+          "timestamp": "2026-11-26T12:52:31.853963Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 10,
+          "profit": 35,
+          "commission": 10
+        },
+        {
+          "openTime": "2026-11-26T12:56:12Z",
+          "closeTime": "2026-11-26T13:00:00.354Z",
+          "timestamp": "2026-11-26T13:00:00.378469Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 10,
+          "profit": -490,
+          "commission": 10
+        },
+        {
+          "openTime": "2026-11-27T12:40:01.992Z",
+          "closeTime": "2026-11-27T12:43:01.016Z",
+          "timestamp": "2026-11-27T12:43:01.033172Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 9,
+          "profit": 216,
+          "commission": 9
+        },
+        {
+          "openTime": "2026-11-30T00:10:31.588Z",
+          "closeTime": "2026-11-30T00:23:11.437Z",
+          "timestamp": "2026-11-30T00:23:11.45227Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 9,
+          "profit": -432,
+          "commission": 9
+        },
+        {
+          "openTime": "2026-11-30T04:36:00.123Z",
+          "closeTime": "2026-11-30T04:38:31.027Z",
+          "timestamp": "2026-11-30T04:38:31.044564Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 9,
+          "profit": -18,
+          "commission": 9
+        },
+        {
+          "openTime": "2026-11-30T05:26:31.491Z",
+          "closeTime": "2026-11-30T05:31:45.839Z",
+          "timestamp": "2026-11-30T05:31:45.849464Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 9,
+          "profit": -432,
+          "commission": 9
+        },
+        {
+          "openTime": "2026-11-30T19:00:30.083Z",
+          "closeTime": "2026-11-30T19:06:00.107Z",
+          "timestamp": "2026-11-30T19:06:00.127607Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 9,
+          "profit": 166.5,
+          "commission": 9
+        },
+        {
+          "openTime": "2026-11-30T19:36:00.24Z",
+          "closeTime": "2026-11-30T19:47:23.161Z",
+          "timestamp": "2026-11-30T19:47:23.1824Z",
+          "state": "ClosedNormal",
+          "command": "Sell",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 9,
+          "profit": 918,
+          "commission": 9
+        },
+        {
+          "openTime": "2026-12-01T00:32:32.404Z",
+          "closeTime": "2026-12-01T00:47:30.817Z",
+          "timestamp": "2026-12-01T00:47:30.842321Z",
+          "state": "ClosedNormal",
+          "command": "Sell",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 9,
+          "profit": 508.5,
+          "commission": 9
+        },
+        {
+          "openTime": "2026-12-01T03:32:00.293Z",
+          "closeTime": "2026-12-01T03:35:36.884Z",
+          "timestamp": "2026-12-01T03:35:36.909067Z",
+          "state": "ClosedNormal",
+          "command": "Sell",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 9,
+          "profit": 918,
+          "commission": 9
+        },
+        {
+          "openTime": "2026-12-01T19:47:31.565Z",
+          "closeTime": "2026-12-01T19:53:51.412Z",
+          "timestamp": "2026-12-01T19:53:51.433849Z",
+          "state": "ClosedNormal",
+          "command": "Sell",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 9,
+          "profit": -432,
+          "commission": 9
+        },
+        {
+          "openTime": "2026-12-02T05:09:35.06Z",
+          "closeTime": "2026-12-02T05:10:31.97Z",
+          "timestamp": "2026-12-02T05:10:31.994998Z",
+          "state": "ClosedNormal",
+          "command": "Sell",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 9,
+          "profit": -139.5,
+          "commission": 9
+        },
+        {
+          "openTime": "2026-12-02T19:32:02.982Z",
+          "closeTime": "2026-12-02T19:38:00.647Z",
+          "timestamp": "2026-12-02T19:38:00.671707Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 9,
+          "profit": 130.5,
+          "commission": 9
         }
       ]
     },
@@ -1695,7 +1937,7 @@
       "id": "BOT-2058831586213992",
       "ypf_state": "Active",
       "ypf_balance": 6067.75,
-      "ypf_equity": 6045.25,
+      "ypf_equity": 6135.25,
       "trades_balance": 6072.25,
       "gap": -4.5,
       "rows": {
@@ -1934,24 +2176,44 @@
       ]
     },
     {
-      "id": "BOT-7961071442562479",
+      "id": "BOT-6192455356057268",
       "ypf_state": "Active",
-      "ypf_balance": 4288.5,
-      "ypf_equity": 4366.5,
-      "trades_balance": 4289.0,
+      "ypf_balance": 5485.5,
+      "ypf_equity": 5468.5,
+      "trades_balance": 5486.0,
       "gap": -0.5,
       "rows": {
         "ClosedNormal/Buy": [
-          2,
-          -284.0
+          35,
+          -2851.5
+        ],
+        "ClosedNormal/Sell": [
+          50,
+          3337.5
+        ]
+      },
+      "closed_rows": 85,
+      "positions": 85
+    },
+    {
+      "id": "BOT-7961071442562479",
+      "ypf_state": "Active",
+      "ypf_balance": 4310.0,
+      "ypf_equity": 4310.0,
+      "trades_balance": 4310.0,
+      "gap": -0.0,
+      "rows": {
+        "ClosedNormal/Buy": [
+          3,
+          -263.0
         ],
         "ClosedNormal/Sell": [
           3,
           -427.0
         ]
       },
-      "closed_rows": 5,
-      "positions": 5,
+      "closed_rows": 6,
+      "positions": 6,
       "excluded": "solde trades"
     },
     {
@@ -2039,26 +2301,6 @@
       "excluded": "solde trades"
     },
     {
-      "id": "BOT-2159721934000208",
-      "ypf_state": "Active",
-      "ypf_balance": 6057.5,
-      "ypf_equity": 6057.5,
-      "trades_balance": 6057.5,
-      "gap": 0.0,
-      "rows": {
-        "ClosedNormal/Buy": [
-          13,
-          -375.0
-        ],
-        "ClosedNormal/Sell": [
-          8,
-          1432.5
-        ]
-      },
-      "closed_rows": 21,
-      "positions": 18
-    },
-    {
       "id": "BOT-2553006837027769",
       "ypf_state": "Active",
       "ypf_balance": 5543.0,
@@ -2077,26 +2319,6 @@
       },
       "closed_rows": 46,
       "positions": 46
-    },
-    {
-      "id": "BOT-6192455356057268",
-      "ypf_state": "Active",
-      "ypf_balance": 5486.0,
-      "ypf_equity": 5486.0,
-      "trades_balance": 5486.0,
-      "gap": 0.0,
-      "rows": {
-        "ClosedNormal/Buy": [
-          35,
-          -2851.5
-        ],
-        "ClosedNormal/Sell": [
-          50,
-          3337.5
-        ]
-      },
-      "closed_rows": 85,
-      "positions": 85
     },
     {
       "id": "BOT-1095984840765706",
