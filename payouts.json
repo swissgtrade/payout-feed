@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-04T15:11:43Z",
-  "total_amount": 297549.38,
+  "updated_at": "2026-12-04T16:11:40Z",
+  "total_amount": 299310.68,
   "payouts": [
+    {
+      "name": "BORIS",
+      "amount": "$595.80",
+      "status": "Versé",
+      "image": "certs/6afe847f2707f8d1299faa55.png"
+    },
+    {
+      "name": "RICCARDO",
+      "amount": "$360.00",
+      "status": "Versé",
+      "image": "certs/6afedf60c836bc45e4105afa.png"
+    },
+    {
+      "name": "RICCARDO",
+      "amount": "$400.50",
+      "status": "Versé",
+      "image": "certs/6afee19e9354fe06620be334.png"
+    },
+    {
+      "name": "RICCARDO",
+      "amount": "$405.00",
+      "status": "Versé",
+      "image": "certs/6b001d9fa80ae50a81e55c7a.png"
+    },
     {
       "name": "RAPHAEL",
       "amount": "$1,800.00",
@@ -37,30 +61,6 @@
       "amount": "$1,198.80",
       "status": "Versé",
       "image": "certs/6b09adeddc52a39d733096d4.png"
-    },
-    {
-      "name": "LUCAS",
-      "amount": "$1,729.80",
-      "status": "Versé",
-      "image": "certs/6b00cc127d717ac3d136d8d4.png"
-    },
-    {
-      "name": "VITOR",
-      "amount": "$1,795.27",
-      "status": "Versé",
-      "image": "certs/6afd4b11963c5231cc239615.png"
-    },
-    {
-      "name": "CHINASA",
-      "amount": "$630.00",
-      "status": "Versé",
-      "image": "certs/6b00711d483c6c2f20fc1e15.png"
-    },
-    {
-      "name": "FREDERIC",
-      "amount": "$1,800.00",
-      "status": "Versé",
-      "image": "certs/6afd888ff00bef1e563e070d.png"
     }
   ]
 }
