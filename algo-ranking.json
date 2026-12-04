@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:11:16Z",
+  "updated_at": "2026-12-04T09:11:13Z",
   "period": {
     "start": null,
     "end": null
@@ -886,26 +886,26 @@
     },
     {
       "id": "BOT-2058831586213992",
-      "score": 26,
+      "score": 24,
       "points": {
-        "net_profit": 14.5,
+        "net_profit": 13.5,
         "profit_factor": 1.0,
         "max_drawdown": 0.0,
-        "sharpe": 7.6,
+        "sharpe": 7.0,
         "positive_days": 3.0,
         "best_day_share": 0.0
       },
-      "net_profit": 1450.75,
-      "return_pct": 29.02,
-      "balance": 6450.75,
+      "net_profit": 1350.25,
+      "return_pct": 27.0,
+      "balance": 6350.25,
       "max_drawdown": 2527.0,
-      "profit_factor": 1.14,
+      "profit_factor": 1.13,
       "no_losing_trade": false,
-      "sharpe": 1.52,
+      "sharpe": 1.4,
       "positive_days": 52.0,
       "best_day": 1739.25,
-      "best_day_share": 119.9,
-      "trades": 124,
+      "best_day_share": 128.8,
+      "trades": 125,
       "days_traded": 25,
       "markets": [
         "ES",
@@ -1015,7 +1015,7 @@
         ],
         [
           "2026-12-04",
-          6450.75
+          6350.25
         ]
       ],
       "rank": 9
