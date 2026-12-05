@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-12-05T13:51:51Z",
+  "updated_at": "2026-12-05T21:38:21Z",
   "total_amount": 299310.68,
   "payouts": [
+    {
+      "name": "CLAUDIA",
+      "amount": "$1,779.30",
+      "status": "Versé",
+      "image": "certs/6a62058c1b50e45d64412bfb.png"
+    },
     {
       "name": "BORIS",
       "amount": "$595.80",
@@ -55,12 +61,6 @@
       "amount": "$1,192.50",
       "status": "Versé",
       "image": "certs/6b09ae17ce3d5f5e05c744f5.png"
-    },
-    {
-      "name": "DARJO",
-      "amount": "$1,198.80",
-      "status": "Versé",
-      "image": "certs/6b09adeddc52a39d733096d4.png"
     }
   ]
 }
