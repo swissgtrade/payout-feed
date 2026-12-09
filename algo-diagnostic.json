@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T06:50:45Z",
+  "updated_at": "2026-12-09T07:11:14Z",
   "history_fields": [
     "accountId",
     "closePrice",
@@ -1806,7 +1806,7 @@
       "id": "BOT-6192455356057268",
       "ypf_state": "Active",
       "ypf_balance": 6077.0,
-      "ypf_equity": 6428.0,
+      "ypf_equity": 6269.0,
       "trades_balance": 6077.5,
       "gap": -0.5,
       "rows": {
@@ -1953,9 +1953,9 @@
     {
       "id": "BOT-2553006837027769",
       "ypf_state": "Active",
-      "ypf_balance": 5670.0,
-      "ypf_equity": 5670.0,
-      "trades_balance": 5670.0,
+      "ypf_balance": 5641.0,
+      "ypf_equity": 5641.0,
+      "trades_balance": 5641.0,
       "gap": 0.0,
       "rows": {
         "ClosedNormal/Buy": [
@@ -1963,12 +1963,12 @@
           1.75
         ],
         "ClosedNormal/Sell": [
-          34,
-          668.25
+          35,
+          639.25
         ]
       },
-      "closed_rows": 56,
-      "positions": 56
+      "closed_rows": 57,
+      "positions": 57
     },
     {
       "id": "BOT-1095984840765706",
