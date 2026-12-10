@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T14:11:16Z",
+  "updated_at": "2026-12-10T15:11:16Z",
   "history_fields": [
     "accountId",
     "closePrice",
@@ -1332,56 +1332,23 @@
     {
       "id": "BOT-8517304211838272",
       "ypf_state": "Active",
-      "ypf_balance": 6752.5,
-      "ypf_equity": 6752.5,
-      "trades_balance": 6796.5,
+      "ypf_balance": 6982.5,
+      "ypf_equity": 6982.5,
+      "trades_balance": 7026.5,
       "gap": -44.0,
       "rows": {
         "ClosedNormal/Buy": [
-          342,
-          1850.0
+          345,
+          2080.0
         ],
         "ClosedNormal/Sell": [
           355,
           -53.5
         ]
       },
-      "closed_rows": 697,
-      "positions": 327,
+      "closed_rows": 700,
+      "positions": 330,
       "recent": [
-        {
-          "openTime": "2026-12-08T14:59:15.628Z",
-          "closeTime": "2026-12-08T15:00:30.389Z",
-          "timestamp": "2026-12-08T15:00:30.411513Z",
-          "state": "ClosedNormal",
-          "command": "Buy",
-          "tradeSymbol": "MNQ.CME",
-          "volume": 2,
-          "profit": 27.10000000000582,
-          "commission": 2
-        },
-        {
-          "openTime": "2026-12-08T14:59:14.896Z",
-          "closeTime": "2026-12-08T15:00:30.389Z",
-          "timestamp": "2026-12-08T15:00:30.411531Z",
-          "state": "ClosedNormal",
-          "command": "Buy",
-          "tradeSymbol": "MNQ.CME",
-          "volume": 2,
-          "profit": 27.10000000000582,
-          "commission": 2
-        },
-        {
-          "openTime": "2026-12-08T14:59:14.288Z",
-          "closeTime": "2026-12-08T15:00:30.389Z",
-          "timestamp": "2026-12-08T15:00:30.411532Z",
-          "state": "ClosedNormal",
-          "command": "Buy",
-          "tradeSymbol": "MNQ.CME",
-          "volume": 2,
-          "profit": 27.10000000000582,
-          "commission": 2
-        },
         {
           "openTime": "2026-12-08T14:59:12.563Z",
           "closeTime": "2026-12-08T15:00:30.389Z",
@@ -1568,16 +1535,49 @@
           "volume": 1,
           "profit": -11,
           "commission": 1
+        },
+        {
+          "openTime": "2026-12-10T15:08:13.557Z",
+          "closeTime": "2026-12-10T15:09:57.33Z",
+          "timestamp": "2026-12-10T15:09:57.35569Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 2,
+          "profit": 117,
+          "commission": 2
+        },
+        {
+          "openTime": "2026-12-10T15:07:45.59Z",
+          "closeTime": "2026-12-10T15:09:57.33Z",
+          "timestamp": "2026-12-10T15:09:57.355706Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 1,
+          "profit": 58.5,
+          "commission": 1
+        },
+        {
+          "openTime": "2026-12-10T15:04:58.308Z",
+          "closeTime": "2026-12-10T15:09:57.33Z",
+          "timestamp": "2026-12-10T15:09:57.355709Z",
+          "state": "ClosedNormal",
+          "command": "Buy",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 1,
+          "profit": 58.5,
+          "commission": 1
         }
       ]
     },
     {
       "id": "BOT-1060364672318105",
       "ypf_state": "Active",
-      "ypf_balance": 7749.5,
-      "ypf_equity": 7749.5,
+      "ypf_balance": 7749.0,
+      "ypf_equity": 7169.5,
       "trades_balance": 7740.5,
-      "gap": 9.0,
+      "gap": 8.5,
       "rows": {
         "ClosedNormal/Buy": [
           150,
@@ -1814,24 +1814,25 @@
       ]
     },
     {
-      "id": "BOT-6192455356057268",
+      "id": "BOT-5985115771848889",
       "ypf_state": "Active",
-      "ypf_balance": 7846.0,
-      "ypf_equity": 7939.5,
-      "trades_balance": 7846.5,
+      "ypf_balance": 4925.5,
+      "ypf_equity": 5256.0,
+      "trades_balance": 4926.0,
       "gap": -0.5,
       "rows": {
         "ClosedNormal/Buy": [
-          43,
-          -1728.0
+          154,
+          -177.0
         ],
         "ClosedNormal/Sell": [
-          62,
-          4574.5
+          114,
+          103.0
         ]
       },
-      "closed_rows": 105,
-      "positions": 105
+      "closed_rows": 268,
+      "positions": 268,
+      "excluded": "solde trades"
     },
     {
       "id": "BOT-7670834552430896",
@@ -1994,6 +1995,26 @@
       "positions": 62
     },
     {
+      "id": "BOT-6192455356057268",
+      "ypf_state": "Active",
+      "ypf_balance": 7630.5,
+      "ypf_equity": 7630.5,
+      "trades_balance": 7630.5,
+      "gap": 0.0,
+      "rows": {
+        "ClosedNormal/Buy": [
+          43,
+          -1728.0
+        ],
+        "ClosedNormal/Sell": [
+          64,
+          4358.5
+        ]
+      },
+      "closed_rows": 107,
+      "positions": 107
+    },
+    {
       "id": "BOT-1095984840765706",
       "ypf_state": "Active",
       "ypf_balance": 4517.5,
@@ -2100,27 +2121,6 @@
       "excluded": "solde trades"
     },
     {
-      "id": "BOT-5985115771848889",
-      "ypf_state": "Active",
-      "ypf_balance": 4840.0,
-      "ypf_equity": 4840.0,
-      "trades_balance": 4840.0,
-      "gap": 0.0,
-      "rows": {
-        "ClosedNormal/Buy": [
-          152,
-          -207.0
-        ],
-        "ClosedNormal/Sell": [
-          111,
-          47.0
-        ]
-      },
-      "closed_rows": 263,
-      "positions": 263,
-      "excluded": "solde trades"
-    },
-    {
       "id": "BOT-4683373916715982",
       "ypf_state": "Active",
       "ypf_balance": 4787.0,
@@ -2219,9 +2219,9 @@
     {
       "id": "BOT-9517409723160707",
       "ypf_state": "Active",
-      "ypf_balance": 15891.75,
-      "ypf_equity": 15891.75,
-      "trades_balance": 15891.75,
+      "ypf_balance": 12281.75,
+      "ypf_equity": 12281.75,
+      "trades_balance": 12281.75,
       "gap": -0.0,
       "rows": {
         "ClosedNormal/Buy": [
@@ -2229,12 +2229,12 @@
           2165.25
         ],
         "ClosedNormal/Sell": [
-          79,
-          8726.5
+          80,
+          5116.5
         ]
       },
-      "closed_rows": 157,
-      "positions": 151
+      "closed_rows": 158,
+      "positions": 152
     },
     {
       "id": "BOT-2565877639908149",
@@ -2251,9 +2251,9 @@
     {
       "id": "BOT-2058831586213992",
       "ypf_state": "Active",
-      "ypf_balance": 5282.25,
-      "ypf_equity": 5282.25,
-      "trades_balance": 5282.25,
+      "ypf_balance": 5286.75,
+      "ypf_equity": 5286.75,
+      "trades_balance": 5286.75,
       "gap": 0.0,
       "rows": {
         "ClosedNormal/Buy": [
@@ -2261,12 +2261,12 @@
           -1722.75
         ],
         "ClosedNormal/Sell": [
-          80,
-          2005.0
+          81,
+          2009.5
         ]
       },
-      "closed_rows": 150,
-      "positions": 150
+      "closed_rows": 151,
+      "positions": 151
     },
     {
       "id": "BOT-4166629664461868",
