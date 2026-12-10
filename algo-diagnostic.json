@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:11:15Z",
+  "updated_at": "2026-12-10T21:11:14Z",
   "history_fields": [
     "accountId",
     "closePrice",
@@ -1574,34 +1574,23 @@
     {
       "id": "BOT-1060364672318105",
       "ypf_state": "Active",
-      "ypf_balance": 6480.5,
-      "ypf_equity": 6530.5,
-      "trades_balance": 6472.0,
-      "gap": 8.5,
+      "ypf_balance": 6813.0,
+      "ypf_equity": 6813.0,
+      "trades_balance": 6804.0,
+      "gap": 9.0,
       "rows": {
         "ClosedNormal/Buy": [
           152,
           -4045.5
         ],
         "ClosedNormal/Sell": [
-          147,
-          5517.5
+          148,
+          5849.5
         ]
       },
-      "closed_rows": 299,
-      "positions": 227,
+      "closed_rows": 300,
+      "positions": 228,
       "recent": [
-        {
-          "openTime": "2026-11-27T17:05:00.341Z",
-          "closeTime": "2026-11-27T17:59:41.409Z",
-          "timestamp": "2026-11-27T17:59:41.416236Z",
-          "state": "ClosedNormal",
-          "command": "Buy",
-          "tradeSymbol": "MNQ.CME",
-          "volume": 1,
-          "profit": 333,
-          "commission": 1
-        },
         {
           "openTime": "2026-11-27T17:59:41.477Z",
           "closeTime": "2026-11-27T18:10:00.028Z",
@@ -1810,6 +1799,17 @@
           "volume": 1,
           "profit": -633.5,
           "commission": 1
+        },
+        {
+          "openTime": "2026-12-10T18:43:42.123Z",
+          "closeTime": "2026-12-10T21:01:02.007Z",
+          "timestamp": "2026-12-10T21:01:02.031024Z",
+          "state": "ClosedNormal",
+          "command": "Sell",
+          "tradeSymbol": "MNQ.CME",
+          "volume": 1,
+          "profit": 333,
+          "commission": 1
         }
       ]
     },
@@ -1817,7 +1817,7 @@
       "id": "BOT-9517409723160707",
       "ypf_state": "Active",
       "ypf_balance": 15316.75,
-      "ypf_equity": 15704.25,
+      "ypf_equity": 16579.25,
       "trades_balance": 15321.75,
       "gap": -5.0,
       "rows": {
@@ -2056,47 +2056,6 @@
       ]
     },
     {
-      "id": "BOT-6192455356057268",
-      "ypf_state": "Active",
-      "ypf_balance": 7124.0,
-      "ypf_equity": 7174.0,
-      "trades_balance": 7124.5,
-      "gap": -0.5,
-      "rows": {
-        "ClosedNormal/Buy": [
-          44,
-          -2234.0
-        ],
-        "ClosedNormal/Sell": [
-          64,
-          4358.5
-        ]
-      },
-      "closed_rows": 108,
-      "positions": 108
-    },
-    {
-      "id": "BOT-5985115771848889",
-      "ypf_state": "Active",
-      "ypf_balance": 4702.0,
-      "ypf_equity": 4719.5,
-      "trades_balance": 4702.5,
-      "gap": -0.5,
-      "rows": {
-        "ClosedNormal/Buy": [
-          168,
-          -797.5
-        ],
-        "ClosedNormal/Sell": [
-          115,
-          500.0
-        ]
-      },
-      "closed_rows": 283,
-      "positions": 283,
-      "excluded": "solde trades"
-    },
-    {
       "id": "BOT-7670834552430896",
       "ypf_state": "Active",
       "ypf_balance": 5000.0,
@@ -2257,6 +2216,26 @@
       "positions": 62
     },
     {
+      "id": "BOT-6192455356057268",
+      "ypf_state": "Active",
+      "ypf_balance": 7423.0,
+      "ypf_equity": 7423.0,
+      "trades_balance": 7423.0,
+      "gap": 0.0,
+      "rows": {
+        "ClosedNormal/Buy": [
+          44,
+          -2234.0
+        ],
+        "ClosedNormal/Sell": [
+          65,
+          4657.0
+        ]
+      },
+      "closed_rows": 109,
+      "positions": 109
+    },
+    {
       "id": "BOT-1095984840765706",
       "ypf_state": "Active",
       "ypf_balance": 4517.5,
@@ -2360,6 +2339,27 @@
       },
       "closed_rows": 4,
       "positions": 4,
+      "excluded": "solde trades"
+    },
+    {
+      "id": "BOT-5985115771848889",
+      "ypf_state": "Active",
+      "ypf_balance": 4708.0,
+      "ypf_equity": 4708.0,
+      "trades_balance": 4708.0,
+      "gap": 0.0,
+      "rows": {
+        "ClosedNormal/Buy": [
+          169,
+          -792.0
+        ],
+        "ClosedNormal/Sell": [
+          115,
+          500.0
+        ]
+      },
+      "closed_rows": 284,
+      "positions": 284,
       "excluded": "solde trades"
     },
     {
