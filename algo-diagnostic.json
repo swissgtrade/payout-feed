@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T08:11:13Z",
+  "updated_at": "2026-12-10T09:11:16Z",
   "history_fields": [
     "accountId",
     "closePrice",
@@ -1817,7 +1817,7 @@
       "id": "BOT-9517409723160707",
       "ypf_state": "Active",
       "ypf_balance": 17346.75,
-      "ypf_equity": 17421.75,
+      "ypf_equity": 17984.25,
       "trades_balance": 17351.75,
       "gap": -5.0,
       "rows": {
@@ -2059,7 +2059,7 @@
       "id": "BOT-6192455356057268",
       "ypf_state": "Active",
       "ypf_balance": 7846.0,
-      "ypf_equity": 7878.5,
+      "ypf_equity": 8000.0,
       "trades_balance": 7846.5,
       "gap": -0.5,
       "rows": {
