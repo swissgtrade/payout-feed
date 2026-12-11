@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T06:11:13Z",
+  "updated_at": "2026-12-11T07:11:14Z",
   "period": {
     "start": null,
     "end": null
@@ -635,27 +635,27 @@
     },
     {
       "id": "BOT-4579867662555733",
-      "score": 46,
+      "score": 42,
       "points": {
-        "net_profit": 19.1,
-        "profit_factor": 3.4,
+        "net_profit": 17.6,
+        "profit_factor": 3.1,
         "max_drawdown": 8.9,
-        "sharpe": 14.0,
-        "positive_days": 0.2,
+        "sharpe": 12.5,
+        "positive_days": 0.0,
         "best_day_share": 0.0
       },
-      "net_profit": 1908.0,
-      "return_pct": 38.16,
-      "balance": 6908.0,
+      "net_profit": 1760.0,
+      "return_pct": 35.2,
+      "balance": 6760.0,
       "max_drawdown": 1695.75,
-      "profit_factor": 1.46,
+      "profit_factor": 1.41,
       "no_losing_trade": false,
-      "sharpe": 2.8,
-      "positive_days": 40.9,
+      "sharpe": 2.51,
+      "positive_days": 39.1,
       "best_day": 1844.5,
-      "best_day_share": 96.7,
-      "trades": 88,
-      "days_traded": 22,
+      "best_day_share": 104.8,
+      "trades": 89,
+      "days_traded": 23,
       "markets": [
         "MCL",
         "MES",
@@ -755,6 +755,10 @@
         [
           "2026-12-09",
           6908.0
+        ],
+        [
+          "2026-12-11",
+          6760.0
         ]
       ],
       "rank": 6
@@ -857,74 +861,6 @@
         ]
       ],
       "rank": 7
-    },
-    {
-      "id": "BOT-7961071442562479",
-      "score": 29,
-      "points": {
-        "net_profit": 3.4,
-        "profit_factor": 1.7,
-        "max_drawdown": 19.7,
-        "sharpe": 4.1,
-        "positive_days": 0.0,
-        "best_day_share": 0.0
-      },
-      "net_profit": 340.0,
-      "return_pct": 6.8,
-      "balance": 5340.0,
-      "max_drawdown": 729.0,
-      "profit_factor": 1.23,
-      "no_losing_trade": false,
-      "sharpe": 1.02,
-      "positive_days": 37.5,
-      "best_day": 1595.0,
-      "best_day_share": 469.1,
-      "trades": 16,
-      "days_traded": 8,
-      "markets": [
-        "MGC",
-        "MNQ"
-      ],
-      "start_date": "2026-11-28",
-      "curve": [
-        [
-          "2026-11-28",
-          5000.0
-        ],
-        [
-          "2026-11-30",
-          4858.0
-        ],
-        [
-          "2026-12-01",
-          4289.0
-        ],
-        [
-          "2026-12-03",
-          4310.0
-        ],
-        [
-          "2026-12-04",
-          5905.0
-        ],
-        [
-          "2026-12-07",
-          5867.0
-        ],
-        [
-          "2026-12-08",
-          5584.0
-        ],
-        [
-          "2026-12-09",
-          5646.0
-        ],
-        [
-          "2026-12-11",
-          5340.0
-        ]
-      ],
-      "rank": 8
     },
     {
       "id": "BOT-1060364672318105",
@@ -1093,6 +1029,74 @@
         [
           "2026-12-10",
           6804.0
+        ]
+      ],
+      "rank": 8
+    },
+    {
+      "id": "BOT-7961071442562479",
+      "score": 21,
+      "points": {
+        "net_profit": 1.4,
+        "profit_factor": 0.6,
+        "max_drawdown": 17.4,
+        "sharpe": 1.6,
+        "positive_days": 0.0,
+        "best_day_share": 0.0
+      },
+      "net_profit": 135.0,
+      "return_pct": 2.7,
+      "balance": 5135.0,
+      "max_drawdown": 934.0,
+      "profit_factor": 1.08,
+      "no_losing_trade": false,
+      "sharpe": 0.39,
+      "positive_days": 37.5,
+      "best_day": 1595.0,
+      "best_day_share": 1181.5,
+      "trades": 17,
+      "days_traded": 8,
+      "markets": [
+        "MGC",
+        "MNQ"
+      ],
+      "start_date": "2026-11-28",
+      "curve": [
+        [
+          "2026-11-28",
+          5000.0
+        ],
+        [
+          "2026-11-30",
+          4858.0
+        ],
+        [
+          "2026-12-01",
+          4289.0
+        ],
+        [
+          "2026-12-03",
+          4310.0
+        ],
+        [
+          "2026-12-04",
+          5905.0
+        ],
+        [
+          "2026-12-07",
+          5867.0
+        ],
+        [
+          "2026-12-08",
+          5584.0
+        ],
+        [
+          "2026-12-09",
+          5646.0
+        ],
+        [
+          "2026-12-11",
+          5135.0
         ]
       ],
       "rank": 9
