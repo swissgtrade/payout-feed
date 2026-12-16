@@ -82,6 +82,13 @@ def as_list(payload) -> list:
 
 def api_get(url: str, api_key: str, params: dict) -> list:
     response = requests.get(url, headers=api_headers(api_key), params=params, timeout=60)
+    if not response.ok:
+        # Détails pour le support YPF (la clé n'apparaît jamais : elle est dans l'en-tête de la requête).
+        kept = {k: v for k, v in response.headers.items()
+                if k.lower() in ("date", "server", "content-type", "cf-ray", "x-request-id",
+                                 "x-correlation-id", "www-authenticate")}
+        print(f"Réponse YPF {response.status_code} pour {response.request.method} "
+              f"{response.request.path_url}\n  en-têtes : {kept}\n  corps : {response.text[:500]!r}")
     response.raise_for_status()
     return as_list(response.json())
 
