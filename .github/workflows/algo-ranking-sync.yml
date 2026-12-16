@@ -35,7 +35,8 @@ jobs:
 
       # IP publique du serveur GitHub (variable à chaque passage), utile au support YPF.
       - name: Runner IP
-        run: echo "IP publique du runner : $(curl -s --max-time 10 https://api.ipify.org)"
+        run: |
+          echo "IP publique du runner : $(curl -s --max-time 10 https://api.ipify.org)"
 
       - name: Export algo-ranking.json
         env:
